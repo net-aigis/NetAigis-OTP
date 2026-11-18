@@ -66,5 +66,39 @@ files: [
         "uk": "uk-UA"
       }
     }
+  },
+  {
+    "source": "fastlane/metadata/android/en-US/changelogs/32.txt",
+    "dest": "/changelogs/32.txt",
+    "type": "html",
+    "content_segmentation": 0,
+    "translation": "fastlane/metadata/android/%locale%/changelogs/32.txt",
+    "languages_mapping": {
+      "locale": {
+        "af": "af-ZA",
+        "ar-SA": "ar-SA",
+        "ca": "ca-ES",
+        "cs": "cs-CZ",
+        "de": "de-DE",
+        "es-ES": "es-ES",
+        "eu": "eu-ES",
+        "fr": "fr-FR",
+        "he": "iw-HE",
+        "hu": "hu-HU",
+        "id": "id-ID",
+        "it": "it-IT",
+        "ja": "ja-JP",
+        "pl": "pl-PL",
+        "pt-BR": "pt-BR",
+        "ru": "ru-RU",
+        "si-LK": "si-LK",
+        "sv-SE": "sv-SE",
+        "ta-IN": "ta-IN",
+        "tr": "tr-TR",
+        "uk": "uk-UA",
+        "zh-CN": "zh-CN",
+        "zh-TW": "zh-TW"
+      }
+    }
   }
 ]

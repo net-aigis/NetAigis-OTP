@@ -22,6 +22,7 @@ Oproti FreeOTP+ se NetAigis OTP zaměřuje na přehlednější osobní uspořád
     <li>Podrobnosti tokenu a úpravy s nápovědou k polím</li>
     <li>Volitelné biometrické / PIN uzamčení aplikace</li>
     <li>Offline ikony vydavatelů pro mnoho známých služeb</li>
+    <li>Volitelný export a import záloh šifrovaných heslem</li>
 </ul>
 
 NetAigis OTP vychází z forku FreeOTP+ a spravuje jej <a href="https://net-aigis.de/">NetAigis</a>.

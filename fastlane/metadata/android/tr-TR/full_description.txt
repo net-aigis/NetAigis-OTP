@@ -22,6 +22,7 @@ FreeOTP+ ile karşılaştırıldığında NetAigis OTP, tokenları daha kişisel
     <li>Token ayrıntıları ve düzenleme</li>
     <li>İsteğe bağlı biyometrik / PIN kilidi</li>
     <li>Birçok bilinen hizmet için çevrimdışı issuer simgeleri</li>
+    <li>İsteğe bağlı parola şifrelemeli yedek dışa ve içe aktarma</li>
 </ul>
 
 NetAigis OTP, bir FreeOTP+ çatalına dayanır ve <a href="https://net-aigis.de/">NetAigis</a> tarafından sürdürülür.

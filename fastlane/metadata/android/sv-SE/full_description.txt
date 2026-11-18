@@ -22,6 +22,7 @@ Jämfört med FreeOTP+ fokuserar NetAigis OTP på tydligare personlig organiseri
     <li>Tokeninformation och redigering med fälthjälp</li>
     <li>Valfritt biometriskt lås / PIN-lås när appen öppnas</li>
     <li>Offlineikoner för utfärdare hos många välkända tjänster</li>
+    <li>Valfri export och import av lösenordskrypterade säkerhetskopior</li>
 </ul>
 
 NetAigis OTP bygger på en fork av FreeOTP+ och underhålls av <a href="https://net-aigis.de/">NetAigis</a>.

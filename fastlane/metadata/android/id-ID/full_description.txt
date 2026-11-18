@@ -22,6 +22,7 @@ Dibandingkan FreeOTP+, NetAigis OTP berfokus pada pengaturan token pribadi yang 
     <li>Detail dan pengeditan token dengan bantuan kolom</li>
     <li>Kunci biometrik / PIN opsional untuk membuka aplikasi</li>
     <li>Ikon penerbit offline untuk banyak layanan terkenal</li>
+    <li>Ekspor dan impor cadangan dengan enkripsi kata sandi (opsional)</li>
 </ul>
 
 NetAigis OTP didasarkan pada fork FreeOTP+ dan dikelola oleh <a href="https://net-aigis.de/">NetAigis</a>.

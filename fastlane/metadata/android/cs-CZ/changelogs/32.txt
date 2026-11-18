@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Režim snímků obrazovky lze změnit pouze v nastavení aplikace.
+Sekce O aplikaci obsahuje odkaz na překladový projekt Crowdin.
+Byly aktualizovány překlady podporovaných jazyků.

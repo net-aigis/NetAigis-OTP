@@ -67,7 +67,7 @@ Aktuelle Entwicklungsversion: `4.1.1` (versionCode `32`; master/FreeOTP+ stand b
 - Lokale Config: `crowdin.yml` (gitignored), Vorlage `crowdin.example.yml`.
 - CLI: `crowdin upload sources` / `crowdin upload translations` / `crowdin download translations`.
 - Für den Übersetzungsimport `crowdin upload translations --import-eq-suggestions --translate-hidden` verwenden: Der Standardimport überspringt gültige quellgleiche Übersetzungen und Android-Strings mit `translatable="false"`, die Crowdin als `hidden` führt; dadurch bleiben sonst wenige Wörter als unübersetzt stehen.
-- Fastlane-`full_description.txt` enthält HTML-Markup. Für beide Fastlane-Metadatendateien in Crowdin `type: html` setzen und über `dest` die Crowdin-Namen `.txt` beibehalten; dafür muss `preserve_hierarchy: true` gesetzt sein. Crowdin ändert den Parser-Typ bestehender Dateien nicht durch erneutes Hochladen — bei einer Typkorrektur Datei in Crowdin löschen und aus der Source-Konfiguration neu anlegen (vorher vorhandene Übersetzungen sichern).
+- Fastlane-Metadaten (`short_description.txt`, `full_description.txt` und `changelogs/<versionCode>.txt`) in Crowdin mit `type: html` importieren; über `dest` die `.txt`-Dateinamen beibehalten und `preserve_hierarchy: true` setzen. Für Changelogs zusätzlich `content_segmentation: 0` verwenden und die Versionsdatei in `crowdin.example.yml` sowie der lokalen `crowdin.yml` eintragen. Crowdin ändert den Parser-Typ bestehender Dateien nicht durch erneutes Hochladen — bei einer Typkorrektur Übersetzungen lokal sichern, die Crowdin-Datei löschen und aus der Source-Konfiguration neu anlegen.
 - Nach `crowdin upload translations` den Projektfortschritt mit `crowdin status translation --file <Crowdin-Dateiname> --language <Crowdin-Sprachcode>` prüfen. Ein Importjob mit `100%` bestätigt nur, dass der Job verarbeitet wurde, nicht dass Übersetzungen zugeordnet wurden.
 - **Prepare for Release / `--build`:** `helper/release.sh` holt vor dem Build den aktuellen Stand aus Crowdin (`crowdin download translations`). Notfall: `--skip-translations`.
 - ViewModels und Repository-Ergebnisse dürfen keine fertigen Anzeigetexte liefern; fachliche Codes oder `@StringRes`-IDs verwenden.
@@ -286,16 +286,17 @@ Free-Debug:
 Release-Artefakte bauen/hochladen (Forgejo und/oder GitHub; vorerst nur Pro):
 
 ```bash
-./helper/release.sh 4.1.0 --build
-FTOKEN_RELEASE=... ./helper/release.sh 4.1.0 --upload
-./helper/release.sh 4.1.0 --upload-github
-FTOKEN_RELEASE=... ./helper/release.sh 4.1.0 --build --upload --upload-github
+./helper/release.sh VERSION --build
+FTOKEN_RELEASE=... ./helper/release.sh VERSION --upload
+./helper/release.sh VERSION --upload-github
+FTOKEN_RELEASE=... ./helper/release.sh VERSION --build --upload --upload-github
 ```
 
 `release.sh` baut/uploadet derzeit nur Pro (Debug+Release). Free ist pausiert.  
 `--build` pullt vorher Crowdin-Translations (braucht `crowdin` + `crowdin.yml`); Notfall: `--skip-translations`.
 Artefaktnamen: Pro (Default) ohne Suffix — `netaigis-otp-${VERSION}.apk` / `netaigis-otp-debug-${VERSION}.apk`; Free ggf. mit `-free-`.
 Release-Beschreibung kommt aus `app/src/main/res/raw/changelog.md` (Abschnitt `## VERSION`).
+- **Release-Prepare-Checkliste:** VersionCode und Versionsname zentral in `build.gradle.kts` erhöhen; neuen Abschnitt in `app/src/main/res/raw/changelog.md` ergänzen; README-Abschnitt „Latest release“ aktualisieren; Fastlane-Changelogs `fastlane/metadata/android/<locale>/changelogs/<versionCode>.txt` für alle Crowdin-Sprachen anlegen und den Versionspfad in beiden Crowdin-Konfigurationen aktualisieren. Passende Änderungen an Store-Beschreibungen ergänzen. Nach Import den Crowdin-Fortschritt der Beschreibungen und Changelogs je Sprache prüfen — ein erfolgreicher Importjob allein genügt nicht; Übersetzungsstatus muss 100 % sein. Danach Crowdin-Übersetzungen laden und beide Pro-Varianten bauen; vor Abschluss Version in APKs und Prüfsummen der Artefakte prüfen. Upload oder Veröffentlichung nur bei ausdrücklich angefordertem Release.
 GitHub-Ziel: `GITHUB_REPO` (Default `net-aigis/NetAigis-OTP`), Auth über `gh auth` / `GH_TOKEN`.
 
 ---

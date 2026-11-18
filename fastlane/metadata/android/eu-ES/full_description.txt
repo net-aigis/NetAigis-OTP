@@ -22,6 +22,7 @@ FreeOTP+-rekin alderatuta, NetAigis OTP-k tokenak modu argiago eta pertsonalagoa
     <li>Tokenen xehetasunak eta edizioa, eremuen laguntzarekin</li>
     <li>Aukerako blokeo biometrikoa / PINa aplikazioa irekitzeko</li>
     <li>Lineaz kanpoko jaulkitzaile-ikonoak zerbitzu ezagun askorentzat</li>
+    <li>Pasahitz bidez zifratutako babeskopiak aukeran esportatzea eta inportatzea</li>
 </ul>
 
 NetAigis OTP FreeOTP+en fork batean oinarritzen da, eta <a href="https://net-aigis.de/">NetAigis</a>-ek mantentzen du.

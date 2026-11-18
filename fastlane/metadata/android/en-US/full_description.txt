@@ -17,6 +17,7 @@ Compared to FreeOTP+, NetAigis OTP focuses on clearer personal organization of t
 <ul>
     <li>Scan QR codes with CameraX</li>
     <li>Export and import tokens (JSON / key URI) via the Storage Access Framework</li>
+    <li>Optional password-encrypted backup export and import</li>
     <li>Material design with dark theme support</li>
     <li>Search tokens</li>
     <li>Token details and editing with field help</li>

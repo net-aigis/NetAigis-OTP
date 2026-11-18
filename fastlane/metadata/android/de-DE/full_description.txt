@@ -17,6 +17,7 @@ Gegenüber FreeOTP+ liegt der Fokus auf klarerer persönlicher Organisation der 
 <ul>
     <li>QR-Codes mit CameraX</li>
     <li>Token exportieren und importieren (JSON / Key-URI) über das Storage Access Framework</li>
+    <li>Optional passwortverschlüsselter Backup-Export und -Import</li>
     <li>Material Design mit dunkler Theme-Unterstützung</li>
     <li>Token suchen</li>
     <li>Token-Details und Bearbeitung mit Feldhilfe</li>

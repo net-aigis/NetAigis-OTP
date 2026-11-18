@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+A képernyőkép mód csak az alkalmazás beállításaiban módosítható.
+A Névjegy oldal hivatkozást tartalmaz a Crowdin fordítási projektre.
+Frissültek a támogatott nyelvek fordításai.

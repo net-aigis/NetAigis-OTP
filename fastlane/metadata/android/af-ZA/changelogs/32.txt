@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Die skermkiekie-modus kan slegs in die toepassing se instellings verander word.
+Meer oor bevat 'n skakel na die Crowdin-vertaalprojek.
+Vertalings vir ondersteunde tale is opgedateer.

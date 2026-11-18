@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Skärmbildsläget kan bara ändras i appens inställningar.
+Sidan Om innehåller en länk till Crowdins översättningsprojekt.
+Översättningarna för språk som stöds har uppdaterats.

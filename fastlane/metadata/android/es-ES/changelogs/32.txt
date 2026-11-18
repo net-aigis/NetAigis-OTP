@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+El modo de captura de pantalla solo se puede cambiar en los ajustes de la aplicación.
+La sección Acerca de incluye un enlace al proyecto de traducción de Crowdin.
+Se han actualizado las traducciones de los idiomas disponibles.

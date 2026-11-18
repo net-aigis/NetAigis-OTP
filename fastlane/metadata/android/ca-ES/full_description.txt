@@ -22,6 +22,7 @@ En comparació amb FreeOTP+, NetAigis OTP se centra a organitzar els testimonis 
     <li>Detalls i edició de testimonis amb ajuda contextual</li>
     <li>Bloqueig opcional amb biometria / PIN per obrir l’aplicació</li>
     <li>Icones d’emissors disponibles sense connexió per a molts serveis coneguts</li>
+    <li>Exportació i importació opcionals de còpies de seguretat xifrades amb contrasenya</li>
 </ul>
 
 NetAigis OTP es basa en una bifurcació de FreeOTP+ i el manté <a href="https://net-aigis.de/">NetAigis</a>.
