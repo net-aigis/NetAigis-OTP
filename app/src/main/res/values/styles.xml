@@ -6,7 +6,14 @@
         <item name="colorPrimaryVariant">@color/primary</item>
         <item name="colorSecondary">@color/secondary</item>
         <item name="colorSurface">@color/surface</item>
+        <!-- Menus/dialogs use SurfaceContainer*; keep them identical to About/Settings cards. -->
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surface</item>
+        <item name="colorSurfaceContainerLowest">@color/surface</item>
         <item name="colorOnSurface">@color/on_banner</item>
+        <item name="colorOnSurfaceVariant">@color/on_banner_muted</item>
         <item name="colorOnPrimary">@color/primary</item>
         <item name="android:colorBackground">@color/paper</item>
         <item name="android:windowBackground">@drawable/app_background</item>
@@ -17,6 +24,15 @@
         <item name="android:textColorSecondary">@color/on_banner_muted</item>
         <item name="editTextColor">@color/on_banner</item>
         <item name="android:editTextColor">@color/on_banner</item>
+        <item name="materialSwitchStyle">@style/Widget.NetAigis.MaterialSwitch</item>
+        <item name="textInputStyle">@style/Widget.NetAigis.TextInputLayout</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.NetAigis.MaterialAlertDialog</item>
+        <item name="popupMenuBackground">@drawable/surface_panel_outlined</item>
+        <item name="listPopupWindowStyle">@style/Widget.NetAigis.PopupMenu.ListPopupWindow</item>
+        <item name="popupMenuStyle">@style/Widget.NetAigis.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.NetAigis.PopupMenu.Overflow</item>
+        <!-- Elevation overlay would lighten surface popups/dialogs away from Behavior cards. -->
+        <item name="elevationOverlayEnabled">false</item>
         <!-- Keep brand buttons fully opaque when disabled (Save/Restore). -->
         <item name="android:disabledAlpha">1.0</item>
     </style>
@@ -26,7 +42,91 @@
         <item name="colorPrimaryDark">@color/primary_dark</item>
         <item name="colorSecondary">@color/secondary</item>
         <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surface</item>
+        <item name="colorSurfaceContainerLowest">@color/surface</item>
         <item name="colorOnSurface">@color/on_banner</item>
+        <item name="colorOnSurfaceVariant">@color/on_banner_muted</item>
+        <item name="materialSwitchStyle">@style/Widget.NetAigis.MaterialSwitch</item>
+        <item name="textInputStyle">@style/Widget.NetAigis.TextInputLayout</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.NetAigis.MaterialAlertDialog</item>
+        <item name="popupMenuBackground">@drawable/surface_panel_outlined</item>
+        <item name="listPopupWindowStyle">@style/Widget.NetAigis.PopupMenu.ListPopupWindow</item>
+        <item name="popupMenuStyle">@style/Widget.NetAigis.PopupMenu</item>
+        <item name="elevationOverlayEnabled">false</item>
+    </style>
+
+    <!-- Alert dialogs: same surface panel as Behavior/About cards (no elevation tint). -->
+    <style name="MaterialAlertDialog.NetAigis" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">@color/surface</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.NetAigis.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/MaterialAlertDialog.NetAigis</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorPrimary">@color/secondary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surface</item>
+        <item name="colorSurfaceContainerLowest">@color/surface</item>
+        <item name="colorOnSurface">@color/on_banner</item>
+        <item name="colorOnSurfaceVariant">@color/on_banner_muted</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:windowBackground">@drawable/surface_panel_outlined</item>
+        <item name="android:textColorPrimary">@color/on_banner</item>
+        <item name="android:textColorSecondary">@color/on_banner_muted</item>
+        <item name="editTextColor">@color/on_banner</item>
+        <item name="android:editTextColor">@color/on_banner</item>
+        <item name="materialSwitchStyle">@style/Widget.NetAigis.MaterialSwitch</item>
+        <item name="textInputStyle">@style/Widget.NetAigis.TextInputLayout</item>
+        <item name="popupMenuBackground">@drawable/surface_panel_outlined</item>
+    </style>
+
+    <style name="Widget.NetAigis.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/surface_panel_outlined</item>
+    </style>
+
+    <style name="Widget.NetAigis.PopupMenu.Overflow" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/surface_panel_outlined</item>
+    </style>
+
+    <style name="Widget.NetAigis.PopupMenu.ListPopupWindow" parent="Widget.Material3.PopupMenu.ListPopupWindow">
+        <item name="android:popupBackground">@drawable/surface_panel_outlined</item>
+    </style>
+
+    <!-- Inactive track fill matches surface (settings cards / dialogs); active stays lime. -->
+    <style name="Widget.NetAigis.MaterialSwitch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/switch_track_tint</item>
+        <item name="trackDecorationTint">@color/switch_track_decoration_tint</item>
+    </style>
+
+    <!-- Outlined box so Export folder/Format keep a visible frame; floating hint inside. -->
+    <style name="ThemeOverlay.NetAigis.TextInputEditText" parent="">
+        <item name="editTextStyle">@style/Widget.NetAigis.TextInputEditText</item>
+    </style>
+
+    <style name="Widget.NetAigis.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textAppearance">?attr/textAppearanceSubtitle1</item>
+        <item name="android:textColor">@color/on_banner</item>
+    </style>
+
+    <style name="Widget.NetAigis.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.NetAigis.TextInputEditText</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="boxStrokeColor">@color/text_input_box_stroke_settings</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">1dp</item>
+        <!-- Always float the label on the outline (like Format), never as inner placeholder. -->
+        <item name="expandedHintEnabled">false</item>
+        <item name="hintTextColor">@color/text_input_hint_settings</item>
+        <item name="android:textColorHint">@color/on_banner_muted</item>
+        <item name="endIconTint">@color/on_banner</item>
     </style>
 
     <style name="Divider">

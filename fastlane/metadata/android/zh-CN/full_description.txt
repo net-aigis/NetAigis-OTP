@@ -22,6 +22,7 @@ NetAigis OTP 实现开放标准 TOTP（RFC 6238）与 HOTP（RFC 4226），可�
     <li>令牌详情与编辑</li>
     <li>可选的生物识别 / PIN 启动锁定</li>
     <li>面向众多知名服务的离线发行方图标</li>
+    <li>可选的密码加密备份导出和导入</li>
 </ul>
 
 NetAigis OTP 基于 FreeOTP+ 分支，由 <a href="https://net-aigis.de/">NetAigis</a> 维护。

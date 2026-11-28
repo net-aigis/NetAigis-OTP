@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Ekran görüntüsü modu yalnızca uygulamanın Ayarlar bölümünden değiştirilebilir.
+Hakkında sayfasında Crowdin çeviri projesine bir bağlantı bulunur.
+Desteklenen dillerin çevirileri güncellendi.

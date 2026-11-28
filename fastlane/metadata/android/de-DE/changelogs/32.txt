@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Der Screenshot-Modus kann nur in den Einstellungen der App geändert werden.
+Die Über-Seite enthält einen Link zum Crowdin-Übersetzungsprojekt.
+Übersetzungen für die unterstützten Sprachen wurden aktualisiert.

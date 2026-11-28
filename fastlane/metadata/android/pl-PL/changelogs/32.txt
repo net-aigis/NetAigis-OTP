@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Tryb zrzutów ekranu można zmienić tylko w ustawieniach aplikacji.
+Sekcja Informacje zawiera link do projektu tłumaczeń Crowdin.
+Zaktualizowano tłumaczenia obsługiwanych języków.

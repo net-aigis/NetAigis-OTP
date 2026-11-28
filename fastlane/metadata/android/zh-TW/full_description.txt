@@ -22,6 +22,7 @@ NetAigis OTP 實作開放標準 TOTP（RFC 6238）與 HOTP（RFC 4226），可�
     <li>權杖詳細資料與欄位說明編輯功能</li>
     <li>可選的生物辨識／PIN 啟動鎖定</li>
     <li>面向眾多知名服務的離線發行方圖示</li>
+    <li>可選的密碼加密備份匯出與匯入</li>
 </ul>
 
 NetAigis OTP 基於 FreeOTP+ 分支，由 <a href="https://net-aigis.de/">NetAigis</a> 維護。

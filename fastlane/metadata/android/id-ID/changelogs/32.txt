@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Mode tangkapan layar hanya dapat diubah di Setelan aplikasi.
+Halaman Tentang menyertakan tautan ke proyek terjemahan Crowdin.
+Terjemahan untuk bahasa yang didukung telah diperbarui.

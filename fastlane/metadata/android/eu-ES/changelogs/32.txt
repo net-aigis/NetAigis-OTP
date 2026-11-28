@@ -1,0 +1,4 @@
+NetAigis OTP 4.1.1.
+Pantaila-argazkien modua aplikazioaren ezarpenetan soilik alda daiteke.
+Honi buruz atalak Crowdin itzulpen-proiekturako esteka du.
+Onartutako hizkuntzen itzulpenak eguneratu dira.

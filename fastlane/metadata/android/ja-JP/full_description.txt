@@ -22,6 +22,7 @@ FreeOTP+と比べて、NetAigis OTPではトークンをより自分に合った
     <li>トークン詳細と編集</li>
     <li>起動時の任意の生体認証／PIN ロック</li>
     <li>多くの有名サービス向けオフライン発行者アイコン</li>
+    <li>パスワードで暗号化したバックアップのエクスポートとインポート（任意）</li>
 </ul>
 
 NetAigis OTP は FreeOTP+ のフォークを基盤とし、<a href="https://net-aigis.de/">NetAigis</a> が保守しています。

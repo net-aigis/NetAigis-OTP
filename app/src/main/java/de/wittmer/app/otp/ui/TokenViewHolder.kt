@@ -3,7 +3,7 @@ package de.wittmer.app.otp.ui
 import android.app.Activity
 import android.content.Intent
 import android.net.Uri
-import android.widget.PopupMenu
+import androidx.appcompat.widget.PopupMenu
 import androidx.recyclerview.widget.RecyclerView
 import de.wittmer.app.otp.R
 import de.wittmer.app.otp.data.OtpToken

@@ -2,6 +2,23 @@
 
 Android OTP authenticator based on a FreeOTP+ fork, rebranded for NetAigis.
 
+## Latest release
+
+**NetAigis OTP 4.1.2** (version code 33)
+
+Highlights since 4.0.0:
+
+- Token alias, optional icon, and categories for organizing the list
+- Settings and About with legal documents, licenses and in-app changelog
+- Field help on Add/Edit token forms
+- Screenshot protection on all screens when Screenshot mode is off; the mode can only be changed in Settings
+- Configurable export folder for backups
+- Optional password-encrypted export and import
+- Settings import/export with format dropdown and Import/Export actions
+- Shared surface styling for menus, dialogs, switches and text fields
+- Landscape layout keeps content clear of side navigation
+- About includes a Crowdin translation link; translations updated across supported languages
+
 ## Support
 
 - [GitHub Sponsors](https://github.com/sponsors/net-aigis?metadata_project=NetAigis-OTP)
@@ -57,6 +74,10 @@ app/build/outputs/apk/pro/debug/otp-debug.apk
 Example: keep issuer `Ourcloud`, set alias `Nextcloud` for the list title and Nextcloud icon; or set **Icon** explicitly when alias/issuer matching is not enough.
 
 ## Import Notes
+
+### Encrypted backups
+
+Backups can optionally be protected with a password during export and decrypted again during import. JSON and Key-URI exports are supported; unencrypted files remain supported as well.
 
 ### When importing from JSON.
 

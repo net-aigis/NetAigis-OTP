@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">导入密钥 URI 格式</string>
     <string name="export_json_format">导出 JSON 格式</string>
     <string name="export_key_uri_format">导出密钥 URI 格式</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">导出文件夹</string>
     <string name="export_folder_not_set">请选择文件夹</string>
     <string name="export_folder_choose">选择导出文件夹</string>

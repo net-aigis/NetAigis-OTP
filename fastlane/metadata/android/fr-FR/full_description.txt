@@ -22,6 +22,7 @@ Par rapport à FreeOTP+, NetAigis OTP facilite une organisation plus personnelle
     <li>Détails et édition des jetons</li>
     <li>Verrouillage biométrique / PIN optionnel au démarrage</li>
     <li>Icônes d’émetteur hors ligne pour de nombreux services connus</li>
+    <li>Exportation et importation facultatives de sauvegardes chiffrées par mot de passe</li>
 </ul>
 
 NetAigis OTP est basé sur un fork de FreeOTP+ et maintenu par <a href="https://net-aigis.de/">NetAigis</a>.

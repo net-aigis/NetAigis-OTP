@@ -3,11 +3,11 @@
 # Build and/or upload NetAigis OTP release artifacts (Pro only for now).
 #
 # Usage:
-#   ./helper/release.sh 4.1.0 --build
-#   FTOKEN_RELEASE=... ./helper/release.sh 4.1.0 --upload
-#   ./helper/release.sh 4.1.0 --upload-github
-#   FTOKEN_RELEASE=... ./helper/release.sh 4.1.0 --build --upload --upload-github
-#   FTOKEN_RELEASE=... ./helper/release.sh 4.1.0 --upload --force-upload
+#   ./helper/release.sh VERSION --build
+#   FTOKEN_RELEASE=... ./helper/release.sh VERSION --upload
+#   ./helper/release.sh VERSION --upload-github
+#   FTOKEN_RELEASE=... ./helper/release.sh VERSION --build --upload --upload-github
+#   FTOKEN_RELEASE=... ./helper/release.sh VERSION --upload --force-upload
 #
 # --build always pulls the latest translations from Crowdin first (requires
 # crowdin CLI + local crowdin.yml). Use --skip-translations only in emergencies.

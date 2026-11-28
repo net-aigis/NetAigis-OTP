@@ -22,6 +22,7 @@ In vergelyking met FreeOTP+ fokus NetAigis OTP op ’n duideliker persoonlike or
     <li>Tokenbesonderhede en wysiging met veldhulp</li>
     <li>Opsionele biometriese / PIN-slot om die toepassing oop te maak</li>
     <li>Vanlyn uitreiker-ikone vir baie bekende dienste</li>
+    <li>Opsionele wagwoordversleutelde rugsteunuitvoer en -invoer</li>
 </ul>
 
 NetAigis OTP is gebaseer op ’n FreeOTP+-vurk en word deur <a href="https://net-aigis.de/">NetAigis</a> onderhou.

@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">יבוא פורמט מפתח URI</string>
     <string name="export_json_format">יצוא פורמט JSON</string>
     <string name="export_key_uri_format">יצוא פורמט מפתח URI</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">תיקיית ייצוא</string>
     <string name="export_folder_not_set">יש לבחור תיקייה</string>
     <string name="export_folder_choose">בחירת תיקיית ייצוא</string>

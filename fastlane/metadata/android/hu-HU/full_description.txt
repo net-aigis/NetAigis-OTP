@@ -22,6 +22,7 @@ A FreeOTP+-hoz képest a NetAigis OTP a tokenek áttekinthetőbb, személyes ren
     <li>Tokenadatok megtekintése és szerkesztése mezősúgóval</li>
     <li>Opcionális biometrikus / PIN-kódos zárolás az alkalmazás megnyitásakor</li>
     <li>Offline kibocsátói ikonok számos ismert szolgáltatáshoz</li>
+    <li>Opcionális, jelszóval titkosított biztonsági mentés exportálása és importálása</li>
 </ul>
 
 A NetAigis OTP a FreeOTP+ egyik forkjára épül, karbantartója a <a href="https://net-aigis.de/">NetAigis</a>.
