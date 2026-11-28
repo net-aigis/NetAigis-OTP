@@ -68,11 +68,11 @@ files: [
     }
   },
   {
-    "source": "fastlane/metadata/android/en-US/changelogs/32.txt",
-    "dest": "/changelogs/32.txt",
+    "source": "fastlane/metadata/android/en-US/changelogs/33.txt",
+    "dest": "/changelogs/33.txt",
     "type": "html",
     "content_segmentation": 0,
-    "translation": "fastlane/metadata/android/%locale%/changelogs/32.txt",
+    "translation": "fastlane/metadata/android/%locale%/changelogs/33.txt",
     "languages_mapping": {
       "locale": {
         "af": "af-ZA",

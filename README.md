@@ -4,7 +4,7 @@ Android OTP authenticator based on a FreeOTP+ fork, rebranded for NetAigis.
 
 ## Latest release
 
-**NetAigis OTP 4.1.1** (version code 32)
+**NetAigis OTP 4.1.2** (version code 33)
 
 Highlights since 4.0.0:
 
@@ -14,6 +14,8 @@ Highlights since 4.0.0:
 - Screenshot protection on all screens when Screenshot mode is off; the mode can only be changed in Settings
 - Configurable export folder for backups
 - Optional password-encrypted export and import
+- Settings import/export with format dropdown and Import/Export actions
+- Shared surface styling for menus, dialogs, switches and text fields
 - Landscape layout keeps content clear of side navigation
 - About includes a Crowdin translation link; translations updated across supported languages
 

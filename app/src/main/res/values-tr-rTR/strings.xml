@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">Anahtar URI formatını içe aktar</string>
     <string name="export_json_format">JSON formatını dışa aktar</string>
     <string name="export_key_uri_format">Anahtar URI formatını dışa aktar</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">Dışa aktarma klasörü</string>
     <string name="export_folder_not_set">Lütfen seçin</string>
     <string name="export_folder_choose">Dışa aktarma klasörünü seç</string>

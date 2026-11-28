@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">Kulcs URI-formátum importálása</string>
     <string name="export_json_format">JSON-formátum exportálása</string>
     <string name="export_key_uri_format">Kulcs URI-formátum exportálása</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">Exportálási mappa</string>
     <string name="export_folder_not_set">Válasszon mappát</string>
     <string name="export_folder_choose">Exportálási mappa kiválasztása</string>

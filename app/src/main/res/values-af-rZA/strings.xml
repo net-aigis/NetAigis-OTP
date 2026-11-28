@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">Voer sleutel URI formaat in</string>
     <string name="export_json_format">Voer JSON formaat uit</string>
     <string name="export_key_uri_format">Voer sleutel uri formaat uit</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">Uitvoervouer</string>
     <string name="export_folder_not_set">Kies asseblief</string>
     <string name="export_folder_choose">Kies uitvoervouer</string>

@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.1.2 (33)
+
+- Settings import/export uses a format dropdown with Import and Export actions
+- Menus, dialogs, switches and text fields share the same surface panel styling
+- Password fields keep the floating label on the outline
+- Token overflow menu uses the same popup theme as the main menu
+
 ## 4.1.1 (32)
 
 - Restrict Screenshot mode changes to the in-app Settings screen

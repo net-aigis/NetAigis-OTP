@@ -89,6 +89,9 @@
     <string name="import_key_uri_format">Importuj z formatu URI</string>
     <string name="export_json_format">Eksportuj jako JSON</string>
     <string name="export_key_uri_format">Eksportuj jako klucze URI</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">Folder eksportu</string>
     <string name="export_folder_not_set">Wybierz folder</string>
     <string name="export_folder_choose">Wybierz folder eksportu</string>

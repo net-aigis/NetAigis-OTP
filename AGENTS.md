@@ -37,7 +37,7 @@ Wichtig: Änderungen sollen klein, nachvollziehbar und fachlich konsistent sein.
   - CameraX (QR)
   - Biometric
 
-Aktuelle Entwicklungsversion: `4.1.1` (versionCode `32`; master/FreeOTP+ stand bei `3.4` / `26`).
+Aktuelle Entwicklungsversion: `4.1.2` (versionCode `33`; master/FreeOTP+ stand bei `3.4` / `26`).
 
 ---
 
@@ -313,7 +313,8 @@ Release-Beschreibung kommt aus `app/src/main/res/raw/changelog.md` (Abschnitt `#
   6. Prepare-Änderungen committen; vor Upload zusätzlich pushen
   7. Lokales `keystore.properties` vorhanden (signierte Pro-Release-APKs; nicht im Git)
   8. Crowdin-Übersetzungen laden und beide Pro-Varianten bauen (`release.sh VERSION --build`); Version in APKs und Prüfsummen prüfen
-  9. Upload oder Veröffentlichung nur bei ausdrücklich angefordertem Release
+  9. Pro-Release-APK auf den Emulator installieren und starten (`adb install -r release/VERSION/netaigis-otp-VERSION.apk`); `versionName`/`versionCode` am Gerät verifizieren
+  10. Upload oder Veröffentlichung nur bei ausdrücklich angefordertem Release
 GitHub-Ziel: `GITHUB_REPO` (Default `net-aigis/NetAigis-OTP`), Auth über `gh auth` / `GH_TOKEN`.
 
 ---

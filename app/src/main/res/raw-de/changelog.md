@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 4.1.2 (33)
+
+- Einstellungen Import/Export: Format-Dropdown mit Import- und Export-Aktion
+- Menüs, Dialoge, Schalter und Textfelder teilen dieselbe Surface-Panel-Gestaltung
+- Passwortfelder behalten die Floating-Beschriftung am Rahmen
+- Token-Überlaufmenü nutzt dasselbe Popup-Theme wie das Hauptmenü
+
 ## 4.1.1 (32)
 
 - Screenshot-Modus nur noch in den App-Einstellungen änderbar
