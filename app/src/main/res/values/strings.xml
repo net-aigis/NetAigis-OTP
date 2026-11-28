@@ -106,6 +106,9 @@
     <string name="import_key_uri_format">Import key URI format</string>
     <string name="export_json_format">Export JSON format</string>
     <string name="export_key_uri_format">Export key URI format</string>
+    <string name="import_export_format_label">Format</string>
+    <string name="import_export_format_json">JSON</string>
+    <string name="import_export_format_key_uri">Key URI</string>
     <string name="export_folder_label">Export folder</string>
     <string name="export_folder_not_set">Please select</string>
     <string name="export_folder_choose">Choose export folder</string>

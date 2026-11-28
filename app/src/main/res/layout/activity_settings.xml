@@ -118,7 +118,9 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:hint="@string/export_folder_label">
+                        android:hint="@string/export_folder_label"
+                        app:boxStrokeColor="@color/text_input_box_stroke_settings"
+                        app:hintTextColor="@color/text_input_hint_settings">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/export_folder_value"
@@ -130,44 +132,70 @@
                             android:importantForAutofill="no"
                             android:inputType="none"
                             android:longClickable="false"
+                            android:textAppearance="?attr/textAppearanceSubtitle1"
                             android:textColor="@color/on_banner" />
                     </com.google.android.material.textfield.TextInputLayout>
 
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btn_import_json"
-                        style="@style/Widget.Material3.Button.TextButton"
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/import_export_format_layout"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:gravity="start|center_vertical"
-                        android:text="@string/import_json_format"
-                        android:textColor="@color/on_banner" />
+                        android:layout_marginTop="8dp"
+                        android:hint="@string/import_export_format_label"
+                        app:boxBackgroundColor="@android:color/transparent"
+                        app:boxStrokeColor="@color/text_input_box_stroke_settings"
+                        app:endIconMode="dropdown_menu"
+                        app:endIconTint="@color/on_banner"
+                        app:hintTextColor="@color/text_input_hint_settings">
 
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btn_import_key_uri"
-                        style="@style/Widget.Material3.Button.TextButton"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:gravity="start|center_vertical"
-                        android:text="@string/import_key_uri_format"
-                        android:textColor="@color/on_banner" />
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/import_export_format"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:cursorVisible="false"
+                            android:inputType="none"
+                            android:importantForAutofill="no"
+                            android:paddingStart="16dp"
+                            android:paddingTop="17dp"
+                            android:paddingEnd="16dp"
+                            android:paddingBottom="17dp"
+                            android:popupBackground="@color/surface"
+                            android:textAppearance="?attr/textAppearanceSubtitle1"
+                            android:textColor="@color/on_banner" />
+                    </com.google.android.material.textfield.TextInputLayout>
 
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btn_export_json"
-                        style="@style/Widget.Material3.Button.TextButton"
+                    <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:gravity="start|center_vertical"
-                        android:text="@string/export_json_format"
-                        android:textColor="@color/on_banner" />
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
 
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btn_export_key_uri"
-                        style="@style/Widget.Material3.Button.TextButton"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:gravity="start|center_vertical"
-                        android:text="@string/export_key_uri_format"
-                        android:textColor="@color/on_banner" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_import"
+                            style="@style/Widget.Material3.Button"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="4dp"
+                            android:layout_weight="1"
+                            android:text="@string/import_text"
+                            android:textColor="@color/primary"
+                            android:textStyle="bold"
+                            app:backgroundTint="@color/secondary" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_export"
+                            style="@style/Widget.Material3.Button"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:layout_weight="1"
+                            android:text="@string/export_text"
+                            android:textColor="@color/primary"
+                            android:textStyle="bold"
+                            app:backgroundTint="@color/secondary" />
+                    </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>

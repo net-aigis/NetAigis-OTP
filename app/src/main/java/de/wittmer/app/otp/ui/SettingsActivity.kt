@@ -11,6 +11,7 @@ import android.util.Log
 import android.util.TypedValue
 import android.view.LayoutInflater
 import android.view.View
+import android.widget.ArrayAdapter
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
@@ -187,26 +188,46 @@ class SettingsActivity : BaseActivity() {
         binding.exportFolderValue.setOnClickListener {
             showExportFolderChooserDialog()
         }
-        binding.btnImportJson.setOnClickListener {
-            performFileSearch(READ_JSON_REQUEST_CODE)
+
+        val formatLabels = listOf(
+            getString(R.string.import_export_format_json),
+            getString(R.string.import_export_format_key_uri)
+        )
+        val formatAdapter = ArrayAdapter(this, R.layout.spinner_dropdown_item_settings, formatLabels)
+        formatAdapter.setDropDownViewResource(R.layout.spinner_dropdown_item_settings)
+        binding.importExportFormat.setAdapter(formatAdapter)
+        binding.importExportFormat.setText(formatLabels.first(), false)
+        binding.importExportFormat.setOnClickListener {
+            binding.importExportFormat.showDropDown()
         }
-        binding.btnImportKeyUri.setOnClickListener {
-            performFileSearch(READ_KEY_URI_REQUEST_CODE)
+
+        binding.btnImport.setOnClickListener {
+            if (isKeyUriFormatSelected()) {
+                performFileSearch(READ_KEY_URI_REQUEST_CODE)
+            } else {
+                performFileSearch(READ_JSON_REQUEST_CODE)
+            }
         }
-        binding.btnExportJson.setOnClickListener {
-            startExport(
-                titleRes = R.string.export_json_format,
-                baseName = "netaigis-otp-backup",
-                requestCode = WRITE_JSON_REQUEST_CODE
-            )
+        binding.btnExport.setOnClickListener {
+            if (isKeyUriFormatSelected()) {
+                startExport(
+                    titleRes = R.string.export_key_uri_format,
+                    baseName = "netaigis-otp-keyuri",
+                    requestCode = WRITE_KEY_URI_REQUEST_CODE
+                )
+            } else {
+                startExport(
+                    titleRes = R.string.export_json_format,
+                    baseName = "netaigis-otp-backup",
+                    requestCode = WRITE_JSON_REQUEST_CODE
+                )
+            }
         }
-        binding.btnExportKeyUri.setOnClickListener {
-            startExport(
-                titleRes = R.string.export_key_uri_format,
-                baseName = "netaigis-otp-keyuri",
-                requestCode = WRITE_KEY_URI_REQUEST_CODE
-            )
-        }
+    }
+
+    private fun isKeyUriFormatSelected(): Boolean {
+        return binding.importExportFormat.text?.toString() ==
+            getString(R.string.import_export_format_key_uri)
     }
 
     /**
