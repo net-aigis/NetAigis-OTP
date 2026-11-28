@@ -96,9 +96,16 @@ Aktuelle Entwicklungsversion: `4.1.1` (versionCode `32`; master/FreeOTP+ stand b
   - In Add/Edit mit Autocomplete aus bestehenden Kategorien; Feldhilfe über String-Ressourcen.
   - Persistenz in Room (`otp_tokens.category`); derzeit **nicht** als Key-URI-Query-Parameter (nur Alias/`icon`).
 - **`BaseActivity`** ist die gemeinsame Activity-Basis (`app/.../ui/BaseActivity.kt`):
-  - Screenshot-Modus / `FLAG_SECURE` für jedes Activity-Window
-  - horizontale System-Bar-Insets (Querformat-Nav / Cutouts) an `android.R.id.content`
-  - vertikale Insets (Statusleiste, untere Nav, IME) bleiben screen-spezifisch (Toolbar, Bottom-Buttons)
+ - Screenshot-Modus / `FLAG_SECURE` für jedes Activity-Window
+ - horizontale System-Bar-Insets (Querformat-Nav / Cutouts) an `android.R.id.content`
+ - vertikale Insets (Statusleiste, untere Nav, IME) bleiben screen-spezifisch (Toolbar, Bottom-Buttons)
+- **Theme-Globals** (nicht Screen für Screen nachziehen), in `AppTheme` / `DialogTheme` / `ThemeOverlay.NetAigis.MaterialAlertDialog`:
+  - **Surface-Rollen**: `colorSurface` und alle `colorSurfaceContainer*` = `@color/surface`; `elevationOverlayEnabled=false` (sonst werden Popups/Dialoge aufgehellt)
+  - **Popup-Panels**: `popupMenuBackground` / ListPopup / Overflow = `@drawable/surface_panel_outlined` (`surface` + `line`-Rahmen, wie Behavior/About-Karten)
+  - **PopupMenu-API**: immer `androidx.appcompat.widget.PopupMenu` (nicht `android.widget.PopupMenu`) — Framework-Popup ignoriert die Theme-Globals und wirkt dunkler
+  - **MaterialSwitch** (`materialSwitchStyle` → `Widget.NetAigis.MaterialSwitch`): inaktiver Track = `surface`, aktiver Track = Lime (`secondary`)
+  - **TextInputLayout** (`textInputStyle` → `Widget.NetAigis.TextInputLayout` OutlinedBox): Floating-Hint im Feldrahmen, Stroke ohne Lime-Fokus
+  - **MaterialAlertDialog** (`materialAlertDialogTheme` + `backgroundTint=@color/surface`): Dialog-Fläche wie Behavior-Box; Builder ggf. mit Theme-Overlay-Style aufrufen
 - **Screenshot-Modus** (Einstellung, Default aus):
   - aus → `FLAG_SECURE` gesetzt (Screenshots/Mirrors schwarz bzw. blockiert)
   - an → Flag gelöscht (OTP sichtbar — bewusstes Risiko)

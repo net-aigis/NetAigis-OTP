@@ -320,7 +320,7 @@ class SettingsActivity : BaseActivity() {
         }
         updateEncryptUi()
 
-        val dialog = MaterialAlertDialogBuilder(this)
+        val dialog = MaterialAlertDialogBuilder(this, R.style.ThemeOverlay_NetAigis_MaterialAlertDialog)
             .setTitle(titleRes)
             .setView(dialogBinding.root)
             .setPositiveButton(R.string.export_text, null)
@@ -382,7 +382,7 @@ class SettingsActivity : BaseActivity() {
 
     private fun showImportPasswordDialog(onConfirmed: (CharArray) -> Unit) {
         val dialogBinding = DialogImportPasswordBinding.inflate(LayoutInflater.from(this))
-        val dialog = MaterialAlertDialogBuilder(this)
+        val dialog = MaterialAlertDialogBuilder(this, R.style.ThemeOverlay_NetAigis_MaterialAlertDialog)
             .setTitle(R.string.import_password_title)
             .setView(dialogBinding.root)
             .setPositiveButton(R.string.ok_text, null)
@@ -415,7 +415,7 @@ class SettingsActivity : BaseActivity() {
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f)
             setPadding(titlePadding, titlePadding, titlePadding, titlePadding / 2)
         }
-        val dialog = MaterialAlertDialogBuilder(this)
+        val dialog = MaterialAlertDialogBuilder(this, R.style.ThemeOverlay_NetAigis_MaterialAlertDialog)
             .setCustomTitle(titleView)
             .setMessage(R.string.export_folder_dialog_text)
             .setPositiveButton(R.string.export_folder_choose) { _, _ ->
@@ -545,7 +545,7 @@ class SettingsActivity : BaseActivity() {
     }
 
     private fun confirmAndImportJson(uri: Uri, password: CharArray?) {
-        MaterialAlertDialogBuilder(this)
+        MaterialAlertDialogBuilder(this, R.style.ThemeOverlay_NetAigis_MaterialAlertDialog)
             .setTitle(R.string.import_json_file)
             .setMessage(R.string.import_json_file_warning)
             .setIcon(R.drawable.alert)
