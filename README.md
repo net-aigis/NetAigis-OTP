@@ -6,9 +6,16 @@ Android OTP authenticator based on a FreeOTP+ fork, rebranded for NetAigis.
 
 **NetAigis OTP 4.1.1** (version code 32)
 
-- Screenshot mode can only be changed in the in-app Settings screen.
-- About includes a link to the Crowdin translation project.
-- Translations are updated across supported languages.
+Highlights since 4.0.0:
+
+- Token alias, optional icon, and categories for organizing the list
+- Settings and About with legal documents, licenses and in-app changelog
+- Field help on Add/Edit token forms
+- Screenshot protection on all screens when Screenshot mode is off; the mode can only be changed in Settings
+- Configurable export folder for backups
+- Optional password-encrypted export and import
+- Landscape layout keeps content clear of side navigation
+- About includes a Crowdin translation link; translations updated across supported languages
 
 ## Support
 

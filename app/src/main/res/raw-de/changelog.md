@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 4.1.1 (32)
+
+- Screenshot-Modus nur noch in den App-Einstellungen änderbar
+- Crowdin-Übersetzungslink in About ergänzt
+- Übersetzungen für die unterstützten Sprachen vervollständigt
+
 ## 4.1.0 (31)
 
 - Konfigurierbarer Exportordner für Backups
